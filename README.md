@@ -1,10 +1,10 @@
-# 🍃 2D Naruto Adventure Game
+# 2D Naruto Adventure Game
 
 A fully-featured 2D adventure game built with React.js and HTML5 Canvas, featuring the beloved ninja Naruto Uzumaki. Experience smooth gameplay, combat mechanics, and collectible items in this production-ready web game.
 
 ![Naruto Adventure Game](https://img.shields.io/badge/Game-Naruto%20Adventure-orange?style=for-the-badge&logo=react)
 
-## 🎮 Game Features
+## Game Features
 
 - **Smooth Character Movement**: Control Naruto with responsive WASD or arrow key controls
 - **Combat System**: Attack enemies using chakra-powered abilities
@@ -15,7 +15,7 @@ A fully-featured 2D adventure game built with React.js and HTML5 Canvas, featuri
 - **Responsive Design**: Optimized for all screen sizes
 - **Game Over & Restart**: Complete game loop with score tracking
 
-## 🎯 How to Play
+## How to Play
 
 ### Controls
 - **Movement**: 
@@ -35,10 +35,10 @@ A fully-featured 2D adventure game built with React.js and HTML5 Canvas, featuri
 - **Level**: Increases every 100 points, boosting your stats
 
 #### Items
-- 🧪 **Health Potion** (Red) - Restores 20 health points
-- ⚡ **Chakra Orb** (Blue) - Restores 15 chakra points
-- 🗡️ **Kunai** (Silver) - Grants 5 points
-- 📜 **Scroll** (Gold) - Grants 20 points and special power-up
+-  **Health Potion** (Red) - Restores 20 health points
+- **Chakra Orb** (Blue) - Restores 15 chakra points
+- **Kunai** (Silver) - Grants 5 points
+- **Scroll** (Gold) - Grants 20 points and special power-up
 
 #### Enemies
 - **Basic Ninja** (Gray) - Standard enemy with normal speed
@@ -48,7 +48,7 @@ A fully-featured 2D adventure game built with React.js and HTML5 Canvas, featuri
 ### Objective
 Survive as long as possible while collecting items and defeating enemies to achieve the highest score!
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 - Node.js (v14 or higher)
@@ -82,7 +82,7 @@ npm run build
 
 The built files will be in the `dist` directory, ready for deployment.
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 - **React.js** - Frontend framework
 - **TypeScript** - Type-safe JavaScript
@@ -91,7 +91,7 @@ The built files will be in the `dist` directory, ready for deployment.
 - **Vite** - Fast build tool and development server
 - **Lucide React** - Beautiful icons
 
-## 🎨 Game Architecture
+## Game Architecture
 
 ### Components
 - `Game.tsx` - Main game controller and state management
@@ -108,7 +108,7 @@ The built files will be in the `dist` directory, ready for deployment.
 - `gameUtils.ts` - Game mechanics and collision detection
 - `gameConfig.ts` - Game configuration constants
 
-## 🎯 Game Development Features
+## Game Development Features
 
 - **Modular Architecture**: Clean separation of concerns
 - **Custom Hooks**: Reusable game logic
@@ -117,7 +117,7 @@ The built files will be in the `dist` directory, ready for deployment.
 - **Performance Optimized**: 60fps smooth gameplay
 - **Extensible**: Easy to add new features and content
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
@@ -127,18 +127,18 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## 📝 License
+## License
 
 This project is open source and available under the [MIT License](LICENSE).
 
-## 👨‍💻 Developer
+## Developer
 
 **Michael Ysmael Jr. Fernandez**
 
-- 🐙 GitHub: [@michaelysmael10](https://github.com/michaelysmael10)
-- 💼 LinkedIn: [Michael Ysmael Jr. Fernandez](https://www.linkedin.com/in/michael-ysmael-jr-fernandez-0b4318280/)
+-  GitHub: [@michaelysmael10](https://github.com/michaelysmael10)
+- LinkedIn: [Michael Ysmael Jr. Fernandez](https://www.linkedin.com/in/michael-ysmael-jr-fernandez-0b4318280/)
 
-## 🎮 Screenshots
+##  Screenshots
 
 The game features:
 - Authentic Naruto character design with signature orange outfit and whiskers
@@ -147,7 +147,7 @@ The game features:
 - Professional UI with health bars, chakra meter, and score display
 - Responsive controls for optimal gameplay experience
 
-## 🔮 Future Enhancements
+## Future Enhancements
 
 - Multiple levels and environments
 - Boss battles
@@ -160,4 +160,4 @@ The game features:
 
 ---
 
-**Believe it! 🍃** Start your ninja adventure today!
+**Believe it! ** Start your ninja adventure today!
