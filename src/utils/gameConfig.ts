@@ -1,0 +1,12 @@
+export const GAME_CONFIG = {
+  CANVAS_WIDTH: 800,
+  CANVAS_HEIGHT: 600,
+  PLAYER_SPEED: 5,
+  ENEMY_SPEED: 1,
+  MAX_ENEMIES: 5,
+  MAX_ITEMS: 8,
+  SPAWN_RATES: {
+    ENEMY: 0.01,
+    ITEM: 0.008
+  }
+};
